@@ -1,0 +1,6 @@
+{
+  "name": "1号教室管理系统",
+  "description": "基于脑图设计的班主任进阶管理工具，包含个人档案、教学管理和教室管理三大核心模块。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
